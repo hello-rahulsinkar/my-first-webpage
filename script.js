@@ -189,11 +189,23 @@ aboutSection.appendChild(sectionParagraph);
 
 newParagraph.remove();
 
+const changeTextButton = document.getElementById("changeTextButton");
+changeTextButton.addEventListener("click", function() {
+    document.getElementById("aboutHeading").textContent = "Text Changed Successfully!";
+});
 
+const colorButton = document.getElementById("colorButton");
+// colorButton.addEventListener("click", function() {
+//     document.body.style.backgroundColor = "lightblue";
+// });
 
-
-
-
+colorButton.addEventListener("click", function() {
+    if (document.body.style.backgroundColor === "lightblue") {
+        document.body.style.backgroundColor = "white";
+    } else {
+        document.body.style.backgroundColor = "lightblue";
+    }
+});
 
 
 
