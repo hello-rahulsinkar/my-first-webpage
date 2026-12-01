@@ -190,7 +190,7 @@ aboutSection.appendChild(sectionParagraph);
 newParagraph.remove();
 
 const changeTextButton = document.getElementById("changeTextButton");
-changeTextButton.addEventListener("click", function() {
+changeTextButton.addEventListener("click", function () {
     document.getElementById("aboutHeading").textContent = "Text Changed Successfully!";
 });
 
@@ -199,7 +199,7 @@ const colorButton = document.getElementById("colorButton");
 //     document.body.style.backgroundColor = "lightblue";
 // });
 
-colorButton.addEventListener("click", function() {
+colorButton.addEventListener("click", function () {
     if (document.body.style.backgroundColor === "lightblue") {
         document.body.style.backgroundColor = "white";
     } else {
@@ -207,17 +207,69 @@ colorButton.addEventListener("click", function() {
     }
 });
 
+const contactForm = document.getElementById("contactForm");
+contactForm.addEventListener("submit", function (event) {
+    event.preventDefault();
 
+    const name = document.getElementById("name").value;
+    if (name.trim() === "") {
+        alert("Please enter a valid name.");
+        return;
+    }
+    const email = document.getElementById("email").value;
+    // if (!email.includes("@") || !email.includes(".")) {
+    //     alert("Please enter a valid email address.");
+    //     return;
+    // }
+    // const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    const emailPattern = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9-]+(\.[a-zA-Z0-9-]+)+$/;
+    if (!emailPattern.test(email)) {
+        alert("Please enter a valid email address.");
+        return;
+    }
+    console.log("Name:", name);
+    console.log("Email:", email);
 
+    alert("Form submitted successfully!");
+    contactForm.reset();
+});
 
+// function greetUser() {
+//     console.log("Welcome, Rahul!");
+// }
+// greetUser();
 
+function greetUser(name) {
+    console.log("Welcome, " + name + "!");
+}
+greetUser("Rahul");
+greetUser("Alex");
 
+function addNumbers(a, b) {
+    return a + b;
+}
+const result = addNumbers(10, 20);
+console.log(result);
 
+function calculateAge(birthYear) {
+    return 2026 - birthYear;
+}
+const age = calculateAge(2000);
+console.log("Your age is " + age);
 
+function calculateTotal(price1, price2) {
+    return price1 + price2;
+}
+const total = calculateTotal(500, 300);
+console.log("Total price: ₹" + total);
 
+const multiply = (a, b) => {
+    return a * b;
+};
+console.log(multiply(5, 4));
 
-
-
-
-
-
+function changeMessage() {
+    document.getElementById("message").textContent =
+        "Thanks for visiting my website!";
+}
+document.getElementById("changeBtn").addEventListener("click", changeMessage);

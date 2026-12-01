@@ -16,7 +16,9 @@
 </body> -->
 
 <body>
-
+    <h2 id="message">Welcome to my website!</h2>
+    <button id="changeBtn">Change Message</button>
+    
     <header>
         <h1>My Personal Profile</h1>
         <p>Welcome to my webpage!</p>
@@ -60,10 +62,23 @@
             <p>I enjoy learning new technologies and building projects.</p>
         </section>
 
-        <section id="contact">
+        <!-- <section id="contact">
             <h2>Contact Me</h2>
             <p>Email: your-email@example.com</p>
             <p>Thank you for visiting my profile!</p>
+        </section> -->
+
+        <section id="contact">
+            <h2>Contact Me</h2>
+            <form id="contactForm">
+                <label for="name">Your Name:</label>
+                <!-- <input type="text" id="name" placeholder="Enter your name"> -->
+                <input type="text" id="name" placeholder="Enter your name" required>
+                <label for="email">Your Email:</label>
+                <!-- <input type="email" id="email" placeholder="Enter your email"> -->
+                <input type="email" id="email" placeholder="Enter your email" required>
+                <button type="submit">Submit</button>
+            </form>
         </section>
     </main>
 
