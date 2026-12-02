@@ -273,3 +273,42 @@ function changeMessage() {
         "Thanks for visiting my website!";
 }
 document.getElementById("changeBtn").addEventListener("click", changeMessage);
+
+let userName = "Rahul";
+function displayUser() {
+    console.log("Inside function:", userName);
+}
+displayUser();
+console.log("Outside function:", userName);
+
+// function showMessage() {
+//     let message = "Hello from inside the function!";
+//     console.log(message);
+// }
+// showMessage();
+// console.log(message);
+
+function showMessage() {
+    let secretText = "Hello from inside the function!";
+    console.log(secretText);
+}
+showMessage();
+// console.log(secretText);
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
