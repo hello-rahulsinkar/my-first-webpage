@@ -295,16 +295,36 @@ function showMessage() {
 showMessage();
 // console.log(secretText);
 
+// {
+//     let city = "Nashik";
+//     console.log("My city:", city);
+// }
+// console.log(city);
 
+// {
+//     var country = "India";
+// }
+// console.log("My country:", country);
 
+// {
+//     let language = "JavaScript";
+//     var framework = "React";
+// }
+// console.log("Framework:", framework);
+// console.log("Language:", language);
 
+// {
+//     const tool = "VS Code";
+//     console.log("My tool:", tool);
+// }
+// console.log(tool);
 
-
-
-
-
-
-
+let name = "Rahul";
+{
+    let name = "Developer";
+    console.log("Inside block:", name);
+}
+console.log("Outside block:", name);
 
 
 
