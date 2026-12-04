@@ -108,15 +108,15 @@ user.city = "Nashik";
 console.log(user.city);
 console.log(user);
 
-const technologies = ["HTML", "CSS", "JavaScript", "React"];
-technologies.pop();
-console.log(technologies);
-technologies.push("Node.js");
-console.log(technologies);
-technologies.shift();
-console.log(technologies);
-technologies.unshift("HTML");
-console.log(technologies);
+// const technologies = ["HTML", "CSS", "JavaScript", "React"];
+// technologies.pop();
+// console.log(technologies);
+// technologies.push("Node.js");
+// console.log(technologies);
+// technologies.shift();
+// console.log(technologies);
+// technologies.unshift("HTML");
+// console.log(technologies);
 // console.log(technologies.includes("React"));
 // console.log(technologies.includes("CSS"));
 // console.log(technologies.indexOf("JavaScript"));
@@ -239,47 +239,47 @@ contactForm.addEventListener("submit", function (event) {
 // }
 // greetUser();
 
-function greetUser(name) {
-    console.log("Welcome, " + name + "!");
-}
-greetUser("Rahul");
-greetUser("Alex");
+// function greetUser(name) {
+//     console.log("Welcome, " + name + "!");
+// }
+// greetUser("Rahul");
+// greetUser("Alex");
 
-function addNumbers(a, b) {
-    return a + b;
-}
-const result = addNumbers(10, 20);
-console.log(result);
+// function addNumbers(a, b) {
+//     return a + b;
+// }
+// const result = addNumbers(10, 20);
+// console.log(result);
 
-function calculateAge(birthYear) {
-    return 2026 - birthYear;
-}
-const age = calculateAge(2000);
-console.log("Your age is " + age);
+// function calculateAge(birthYear) {
+//     return 2026 - birthYear;
+// }
+// const age = calculateAge(2000);
+// console.log("Your age is " + age);
 
-function calculateTotal(price1, price2) {
-    return price1 + price2;
-}
-const total = calculateTotal(500, 300);
-console.log("Total price: ₹" + total);
+// function calculateTotal(price1, price2) {
+//     return price1 + price2;
+// }
+// const total = calculateTotal(500, 300);
+// console.log("Total price: ₹" + total);
 
-const multiply = (a, b) => {
-    return a * b;
-};
-console.log(multiply(5, 4));
+// const multiply = (a, b) => {
+//     return a * b;
+// };
+// console.log(multiply(5, 4));
 
-function changeMessage() {
-    document.getElementById("message").textContent =
-        "Thanks for visiting my website!";
-}
-document.getElementById("changeBtn").addEventListener("click", changeMessage);
+// function changeMessage() {
+//     document.getElementById("message").textContent =
+//         "Thanks for visiting my website!";
+// }
+// document.getElementById("changeBtn").addEventListener("click", changeMessage);
 
-let userName = "Rahul";
-function displayUser() {
-    console.log("Inside function:", userName);
-}
-displayUser();
-console.log("Outside function:", userName);
+// let userName = "Rahul";
+// function displayUser() {
+//     console.log("Inside function:", userName);
+// }
+// displayUser();
+// console.log("Outside function:", userName);
 
 // function showMessage() {
 //     let message = "Hello from inside the function!";
@@ -288,12 +288,12 @@ console.log("Outside function:", userName);
 // showMessage();
 // console.log(message);
 
-function showMessage() {
-    let secretText = "Hello from inside the function!";
-    console.log(secretText);
-}
-showMessage();
-// console.log(secretText);
+// function showMessage() {
+//     let secretText = "Hello from inside the function!";
+//     console.log(secretText);
+// }
+// showMessage();
+// // console.log(secretText);
 
 // {
 //     let city = "Nashik";
@@ -319,12 +319,53 @@ showMessage();
 // }
 // console.log(tool);
 
-let name = "Rahul";
-{
-    let name = "Developer";
-    console.log("Inside block:", name);
-}
-console.log("Outside block:", name);
+// let name = "Rahul";
+// {
+//     let name = "Developer";
+//     console.log("Inside block:", name);
+// }
+// console.log("Outside block:", name);
+
+// const technologies = ["HTML", "CSS", "JavaScript", "React"];
+// technologies.forEach(function(technology) {
+//     console.log(technology);
+// });
+
+// const fruits = ["Apple", "Banana", "Mango"];
+// fruits.forEach(function(fruit, index) {
+//     console.log(index, fruit);
+// });
+
+// fruits.forEach((fruit, index) => {
+//     console.log(`${index + 1}. ${fruit}`);
+// });
+
+// const skills1 = ["HTML", "CSS", "JavaScript"];
+// skills1.forEach((skill) => {
+//     console.log("I am learning " + skill);
+// });
+
+// const numbers = [1, 2, 3, 4, 5];
+// const doubledNumbers = numbers.map(function(number) {
+//     return number * 2;
+// });
+// console.log(doubledNumbers);
+
+// const numbers = [1, 2, 3, 4, 5];
+// const squaredNumbers = numbers.map(function(number) {
+//     return number * number;
+// });
+// console.log(squaredNumbers);
+
+// const prices = [100, 200, 300];
+// const discountedPrices = prices.map(price => price * 0.9);
+// console.log(discountedPrices);
+
+const names = ["rahul", "amit", "sneha"];
+const capitalizedNames = names.map(name => name.toUpperCase());
+console.log(capitalizedNames);
+
+
 
 
 
