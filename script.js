@@ -361,9 +361,56 @@ contactForm.addEventListener("submit", function (event) {
 // const discountedPrices = prices.map(price => price * 0.9);
 // console.log(discountedPrices);
 
-const names = ["rahul", "amit", "sneha"];
-const capitalizedNames = names.map(name => name.toUpperCase());
-console.log(capitalizedNames);
+// const names = ["rahul", "amit", "sneha"];
+// const capitalizedNames = names.map(name => name.toUpperCase());
+// console.log(capitalizedNames);
+
+// const numbers = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
+// const evenNumbers = numbers.filter(function(number) {
+//     return number % 2 === 0;
+// });
+// console.log(evenNumbers);
+
+// const numbers = [2, 4, 6, 8, 10];
+// const bigNumbers = numbers.filter(function(number) {
+//     return number > 5;
+// });
+// console.log(bigNumbers);
+
+// const numbers = [2, 4, 6, 8, 10];
+// const smallNumbers = numbers.filter(function(number) {
+//     return number <= 5;
+// });
+// console.log(smallNumbers);
+
+// const names = ["Rahul", "Amit", "Ravi", "Sneha", "Raj"];
+// const longNames = names.filter(function(name) {
+//     return name.length > 4;
+// });
+// console.log(longNames);
+
+const students = [
+    { name: "Rahul", marks: 85 },
+    { name: "Amit", marks: 45 },
+    { name: "Sneha", marks: 92 },
+    { name: "Ravi", marks: 35 }
+];
+// const passedStudents = students.filter(function(student) {
+//     return student.marks >= 50;
+// });
+const passedStudents = students.filter(student => { return student.marks >= 50 });
+console.log(passedStudents);
+
+
+
+
+
+
+
+
+
+
+
 
 
 
